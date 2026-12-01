@@ -4,3 +4,7 @@ dist
 dist-ssr
 *.local
 .env
+# Native app build output
+build/
+xcuserdata/
+*.xcuserstate
